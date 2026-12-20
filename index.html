@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Big Leaf Bunch | Free Dinosaur Coloring Pages &amp; Storybook</title>
+<meta name="description" content="Free printable dinosaur coloring pages from The Big Leaf Bunch, a coloring storybook for ages 6–10 with a real fossil fact on every page.">
+<meta property="og:title" content="The Big Leaf Bunch: Free Dinosaur Coloring Pages">
+<meta property="og:description" content="Print 3 free coloring pages and meet Twig, Juni, Bean, Rosa and Clover.">
+<meta property="og:image" content="https://bigleafbunch.site/img/og.jpg">
+<meta property="og:url" content="https://bigleafbunch.site/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/twig.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#0d97fc;--lime:#b8e006;--leaf:#7fb522;--dk:#22501a;--orange:#f36902;--cream:#fff9e8;--ink:#2a2419;--muted:#5d5648}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-weight:600}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;font-weight:900;text-decoration:none;border-radius:999px;padding:16px 30px;font-size:1.1rem;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:#fff;box-shadow:0 5px 0 #a54600}
+.btn-white{background:#fff;color:var(--dk);box-shadow:0 5px 0 #b9c7a8}
+.outline{color:#fff;-webkit-text-stroke:0;text-shadow:3px 3px 0 var(--dk),-3px 3px 0 var(--dk),3px -3px 0 var(--dk),-3px -3px 0 var(--dk),0 3px 0 var(--dk),3px 0 0 var(--dk),0 -3px 0 var(--dk),-3px 0 0 var(--dk)}
+/* nav */
+nav{position:absolute;top:0;left:0;right:0;z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:16px}
+nav .logo,nav .links a{text-shadow:2px 2px 0 var(--dk),-2px 2px 0 var(--dk),2px -2px 0 var(--dk),-2px -2px 0 var(--dk)}
+nav .logo{font-weight:900;font-size:1.25rem;text-decoration:none}
+nav .links a{margin-left:20px;font-weight:800;text-decoration:none}
+/* hero */
+.hero{background:url(img/hero-bg.jpg) center bottom/cover no-repeat;padding:110px 0 70px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4rem);line-height:1.05;margin:0 0 14px;font-weight:900}
+.hero h1 .lime{color:var(--lime)}
+.hero p.lead{font-size:1.25rem;background:rgba(255,249,232,.95);border:4px solid var(--dk);border-radius:22px;padding:16px 20px;margin:0 0 24px;max-width:520px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero .cover{height:auto;width:100%;transform:rotate(3deg);border:8px solid #fff;border-radius:10px;box-shadow:0 18px 40px rgba(0,40,0,.35);max-width:400px;margin:0 auto}
+/* sections */
+section{padding:70px 0}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;color:var(--dk);margin:0 0 10px;font-weight:900;text-align:center}
+.sub{text-align:center;color:var(--muted);font-size:1.15rem;max-width:640px;margin:0 auto 40px}
+/* characters */
+.chars{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.char{background:#fff;border:4px solid var(--dk);border-radius:24px;padding:16px 12px 18px;text-align:center;display:flex;flex-direction:column}
+.char .pic{height:190px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:10px}
+.char .pic img{max-height:190px;width:auto}
+.char h3{margin:0;font-size:1.4rem;color:var(--dk);font-weight:900}
+.char .sp{font-size:.85rem;color:var(--orange);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.char p{margin:6px 0 0;font-size:.95rem;color:var(--muted)}
+/* freebie */
+.free{background:var(--dk);color:#fff;border-radius:32px;margin:0 20px;padding:60px 20px}
+.free h2{color:#fff}
+.free .sub{color:#dfe9cf}
+.pages{display:flex;justify-content:center;gap:22px;margin:0 auto 36px}
+.pages img{width:min(200px,26vw);background:#fff;padding:8px;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.pages img:nth-child(1){transform:rotate(-4deg)}.pages img:nth-child(3){transform:rotate(4deg)}
+.center{text-align:center}
+.note{font-size:.9rem;color:#c9d8b5;margin-top:14px}
+/* inside */
+.inside{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.feat{list-style:none;padding:0;margin:0}
+.feat li{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px;font-size:1.1rem}
+.feat li b{color:var(--dk)}
+.dot{flex:0 0 26px;height:26px;border-radius:50%;background:var(--lime);border:3px solid var(--dk);margin-top:2px}
+.stack{position:relative;height:440px}
+.stack img{position:absolute;width:56%;background:#fff;padding:7px;border-radius:6px;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.stack img:nth-child(1){left:0;top:30px;transform:rotate(-6deg)}
+.stack img:nth-child(2){right:0;top:20px;transform:rotate(5deg)}
+.stack img:nth-child(3){left:22%;top:0}
+/* buy */
+.buy{background:var(--sky);color:#fff;text-align:center}
+.buy h2{color:#fff}
+.buy .sub{color:#e6f3ff}
+/* author */
+.author{text-align:center;max-width:680px;margin:0 auto}
+.author p{font-size:1.1rem;color:var(--muted)}
+footer{background:var(--dk);color:#dfe9cf;text-align:center;padding:30px 20px;font-size:.95rem}
+footer a{color:#fff}
+@media (max-width:900px){
+  .hero .wrap,.inside{grid-template-columns:1fr}
+  .hero{padding-top:90px;text-align:center}
+  .hero p.lead{margin:0 auto 24px}.hero .ctas{justify-content:center}
+  .chars{grid-template-columns:repeat(2,1fr)}
+  .stack{height:330px;width:100%;max-width:460px;margin:0 auto}
+  nav .links{display:none}
+}
+@media (max-width:480px){.chars{grid-template-columns:1fr 1fr;gap:10px}.char .pic{height:140px}.char .pic img{max-height:140px}.pages{gap:10px}.pages img{padding:4px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" style="color:#fff" href="#">The Big Leaf Bunch</a>
+  <div class="links" style="color:#fff"><a href="#meet">Meet the Bunch</a><a href="#free">Free Pages</a><a href="#book">The Book</a></div>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <h1 class="outline">Free Dinosaur<br><span class="lime">Coloring Pages</span></h1>
+      <p class="lead">Meet Twig, Juni, Bean, Rosa and Clover, five dinosaur friends on a giant adventure. Print 3 free pages to color, then join the whole journey in the book.</p>
+      <div class="ctas">
+        <a class="btn btn-orange" href="big-leaf-bunch-free-coloring-pages.pdf" download>Download free pages</a>
+        <a class="btn btn-white" href="https://www.amazon.com/dp/B0HVH4SJTP">Get the book</a>
+      </div>
+    </div>
+    <img class="cover" src="img/cover.jpg" alt="Cover of The Big Leaf Bunch and the Search for Honey Lake by Sammy Strata" width="900" height="1165">
+  </div>
+</header>
+
+<section id="meet">
+  <div class="wrap">
+    <h2>Meet the Big Leaf Bunch</h2>
+    <p class="sub">Every friend is based on a real animal that lived in North America about 66 million years ago.</p>
+    <div class="chars">
+      <div class="char"><div class="pic"><img src="img/twig.png" alt="Twig the Triceratops"></div><h3>Twig</h3><div class="sp">Triceratops</div><p>A brave map maker who never goes anywhere without his leaf satchel.</p></div>
+      <div class="char"><div class="pic"><img src="img/juni.png" alt="Juni the Acheroraptor"></div><h3>Juni</h3><div class="sp">Acheroraptor</div><p>Fast at everything, especially talking.</p></div>
+      <div class="char"><div class="pic"><img src="img/bean.png" alt="Bean the Ankylosaurus"></div><h3>Bean</h3><div class="sp">Ankylosaurus</div><p>Armored, sleepy and always ready for a snack.</p></div>
+      <div class="char"><div class="pic"><img src="img/rosa.png" alt="Rosa the Quetzalcoatlus"></div><h3>Rosa</h3><div class="sp">Quetzalcoatlus</div><p>A high-flyer who is NOT a dinosaur (she's a pterosaur!).</p></div>
+      <div class="char"><div class="pic"><img src="img/clover.png" alt="Clover the Alamosaurus"></div><h3>Clover</h3><div class="sp">Alamosaurus</div><p>The biggest friend with the softest heart.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="free" style="padding-top:0">
+  <div class="free">
+    <h2>3 Free Pages to Print</h2>
+    <p class="sub">The Meet the Big Leaf Bunch page, the very first page of the story, and a Junior Paleontologist certificate. Free for home and classroom use.</p>
+    <div class="pages">
+      <img src="img/meet.jpg" alt="Meet the Big Leaf Bunch coloring page">
+      <img src="img/page1.jpg" alt="Story page 1 coloring page">
+      <img src="img/cert.jpg" alt="Junior Paleontologist certificate coloring page">
+    </div>
+    <div class="center">
+      <a class="btn btn-orange" href="big-leaf-bunch-free-coloring-pages.pdf" download>Download the free PDF</a>
+      <div class="note">Letter size · prints on any home printer · 5 pages</div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap inside">
+    <div class="stack">
+      <img src="img/page21.jpg" alt="Sample coloring page: Rosa raced the birds">
+      <img src="img/page32.jpg" alt="Sample coloring page: Clover says hello">
+      <img src="img/page9.jpg" alt="Sample coloring page: the fern forest">
+    </div>
+    <div>
+      <h2 style="text-align:left">A coloring book that tells a story</h2>
+      <p style="font-size:1.1rem;color:var(--muted)">The rain hasn't come, the river is shrinking, and the ferns of Big Leaf Valley are turning brown. When Juni hears about a lake that never dries up, the friends set out to find it. Can they find Honey Lake?</p>
+      <ul class="feat">
+        <li><span class="dot"></span><span><b>40 story pages to color</b>, each with a short read-aloud line</span></li>
+        <li><span class="dot"></span><span><b>A real fossil fact</b> on every page</span></li>
+        <li><span class="dot"></span><span><b>Single-sided pages</b>, so markers won't bleed through</span></li>
+        <li><span class="dot"></span><span><b>Dinosaur glossary</b> and a <b>Junior Paleontologist certificate</b></span></li>
+        <li><span class="dot"></span><span>Big 8.5 × 11 inch pages for <b>ages 6–10</b></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="buy">
+  <div class="wrap">
+    <h2>Join the adventure</h2>
+    <p class="sub">The Big Leaf Bunch and the Search for Honey Lake, available in paperback on Amazon.</p>
+    <a class="btn btn-orange" href="https://www.amazon.com/dp/B0HVH4SJTP">Get it on Amazon</a>
+  </div>
+</section>
+
+<section>
+  <div class="author">
+    <h2>About the Author</h2>
+    <p>Sammy Strata loves dinosaurs, maps, and long walks that end with a really good snack. This is Sammy's first adventure with the Big Leaf Bunch, and definitely not the last.</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Sammy Strata · <a href="https://www.amazon.com/dp/B0HVH4SJTP">The Big Leaf Bunch on Amazon</a>
+</footer>
+
+</body>
+</html>
